@@ -3,7 +3,9 @@ import { Link } from 'react-router-dom'
 const FeaturedPost = ({ post }) => {
   return (
     <section className="featured-card">
-      <img src={post.image} alt={post.title} />
+      <div className="media-shell">
+        <img src={post.image} alt={post.title} />
+      </div>
       <div className="featured-copy">
         <p className="eyebrow">Featured story</p>
         <h2>{post.title}</h2>

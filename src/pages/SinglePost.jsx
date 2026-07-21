@@ -23,7 +23,9 @@ const SinglePost = () => {
   return (
     <main className="container section-space">
       <article className="article-shell">
-        <img src={post.image} alt={post.title} className="article-image" />
+        <div className="media-shell">
+          <img src={post.image} alt={post.title} className="article-image" />
+        </div>
         <div className="article-copy">
           <p className="eyebrow">{post.category}</p>
           <h1>{post.title}</h1>

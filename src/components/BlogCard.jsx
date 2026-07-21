@@ -3,7 +3,9 @@ import { Link } from 'react-router-dom'
 const BlogCard = ({ post }) => {
   return (
     <article className="card">
-      <img src={post.image} alt={post.title} className="card-image" />
+      <div className="media-shell">
+        <img src={post.image} alt={post.title} className="card-image" />
+      </div>
       <div className="card-content">
         <p className="eyebrow">{post.category}</p>
         <h3>{post.title}</h3>

@@ -32,10 +32,10 @@ const Home = () => {
       <section className="hero-section">
         <div className="container hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Fictional streetwear journal</p>
+            <p className="eyebrow">Editorial studio</p>
             <h1>Quiet lines. Loud attitude.</h1>
             <p className="hero-text">
-              AUREL is an original fashion label exploring the collision of skate culture, Japanese streetwear, and modern minimalism.
+              AUREL is an original editorial label exploring the collision of skate culture, Japanese streetwear, and contemporary minimalism.
             </p>
             <div className="hero-actions">
               <Link to="/blog" className="button-primary">
