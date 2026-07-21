@@ -3,6 +3,7 @@ import camoJacket from '../assets/vogue/CamoJacket.webp'
 import floral from '../assets/vogue/Floral.jpg'
 import stussy from '../assets/vogue/Stussy.webp'
 import supreme from '../assets/vogue/Supreme.jpg'
+import featured from '../assets/vogue/featured_.png'
 
 const posts = [
   {
@@ -11,7 +12,7 @@ const posts = [
     author: 'Mina Sol',
     date: '2026-07-16',
     category: 'Latest Drops',
-    image: blackMultiCamoShark,
+    image: featured,
     excerpt:
       'A close look at the new capsule that turns minimalist tailoring into urban ritual.',
     content: `Northline Drop 03 arrives as a study in precision: clean lines, muted tones, and utility details that feel lifted from the city after dark. The release blends oversized outerwear, sculpted knits, and low-profile sneakers into a wardrobe built for movement and stillness alike.\n\nThe collection was shaped around the idea of carrying a private attitude into public space. Every piece was designed to feel intentional, not overworked. The result is a line that feels as suited to midnight train rides as it does to gallery openings.`,
