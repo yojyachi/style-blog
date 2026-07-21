@@ -1,3 +1,9 @@
+import blackMultiCamoShark from '../assets/vogue/black-multi-camo-shark-t-shirt.webp'
+import camoJacket from '../assets/vogue/CamoJacket.webp'
+import floral from '../assets/vogue/Floral.jpg'
+import stussy from '../assets/vogue/Stussy.webp'
+import supreme from '../assets/vogue/Supreme.jpg'
+
 const posts = [
   {
     id: 1,
@@ -5,7 +11,7 @@ const posts = [
     author: 'Mina Sol',
     date: '2026-07-16',
     category: 'Latest Drops',
-    image: '/src/assets/vogue/black-multi-camo-shark-t-shirt.webp',
+    image: blackMultiCamoShark,
     excerpt:
       'A close look at the new capsule that turns minimalist tailoring into urban ritual.',
     content: `Northline Drop 03 arrives as a study in precision: clean lines, muted tones, and utility details that feel lifted from the city after dark. The release blends oversized outerwear, sculpted knits, and low-profile sneakers into a wardrobe built for movement and stillness alike.\n\nThe collection was shaped around the idea of carrying a private attitude into public space. Every piece was designed to feel intentional, not overworked. The result is a line that feels as suited to midnight train rides as it does to gallery openings.`,
@@ -19,7 +25,7 @@ const posts = [
     author: 'Jules Park',
     date: '2026-07-10',
     category: 'Styling Guides',
-    image: '/src/assets/vogue/CamoJacket.webp',
+    image: camoJacket,
     excerpt: 'Build sharp outfits using texture, contrast, and proportion instead of loud prints.',
     content: `The monochrome look has become more than a trend; it is now a language of restraint. A dark base layered with tactile materials can create a silhouette that feels expensive even when the palette is simple.\n\nStart with one anchor piece such as a structured coat, then balance it with a soft knit, clean trousers, and a pair of sculptural sneakers. Add contrast through leather, mesh, or brushed cotton. The result is a look that feels severe, but never cold.`,
     readTime: '4 min read',
@@ -32,7 +38,7 @@ const posts = [
     author: 'Anika Reed',
     date: '2026-07-04',
     category: 'Sneaker Culture',
-    image: '/src/assets/vogue/Stussy.webp',
+    image: stussy,
     excerpt: 'Why slim silhouettes and muted soles are shaping the next era of everyday wear.',
     content: `Sneaker culture has always moved in cycles, but what feels fresh now is not loudness. The latest wave favors low-profile shapes, balanced proportions, and clean materials that let the outfit lead.\n\nThis shift reflects a wider appetite for versatility. A crisp sneaker now has to do more than look sharp; it has to work from the studio to the street, and from day to night.`,
     readTime: '6 min read',
@@ -45,7 +51,7 @@ const posts = [
     author: 'Ryo Tanaka',
     date: '2026-06-28',
     category: 'Behind the Brand',
-    image: '/src/assets/vogue/Floral.jpg',
+    image: floral,
     excerpt: 'A behind-the-scenes portrait of how the label develops its next visual language.',
     content: `The creative process behind the label begins with observation rather than trend-chasing. The studio collects references from skate graphics, vintage workwear, and quietly expressive Japanese streetwear. Those references are then filtered through a modern lens.\n\nThe goal is not to mimic a mood, but to build one that feels immediately recognizable. That is why each release is layered, restrained, and rooted in detail.`,
     readTime: '7 min read',
@@ -58,7 +64,7 @@ const posts = [
     author: 'Nadia Vale',
     date: '2026-06-21',
     category: 'Lookbooks',
-    image: '/src/assets/vogue/Supreme.jpg',
+    image: supreme,
     excerpt: 'A nocturnal edit of weathered layers, lacquered leather, and industrial tones.',
     content: `The Night Shift Edit looks at the city as a set of after-hours textures. Concrete, rain, glass, metal, and the warm inside glow of storefronts all feed into the same mood.\n\nThe styling approach is built around contrast: soft wool against hard leather, washed denim against polished hardware, and muted tones against reflective surfaces. It is a wardrobe for the hours between midnight and dawn.`,
     readTime: '5 min read',
@@ -71,7 +77,7 @@ const posts = [
     author: 'Theo Brooks',
     date: '2026-06-12',
     category: 'Fashion Trends',
-    image: '/src/assets/vogue/CamoJacket.webp',
+    image: camoJacket,
     excerpt: 'The enduring influence of utility garments on contemporary fashion vocabulary.',
     content: `Vintage workwear has never disappeared; it simply reappears in new forms. Its lasting appeal comes from the way it balances function with character. Pockets, stitching, and durable fabric all carry memory into the present.\n\nThat emotional texture makes utility pieces especially effective in streetwear. They make the wardrobe feel lived in without sacrificing refinement.`,
     readTime: '4 min read',
@@ -84,7 +90,7 @@ const posts = [
     author: 'Lina Cho',
     date: '2026-06-05',
     category: 'Artist Collaborations',
-    image: '/src/assets/vogue/black-multi-camo-shark-t-shirt.webp',
+    image: blackMultiCamoShark,
     excerpt: 'A conversation about rhythm, texture, and how music can influence a clothing line.',
     content: `In this collaboration, the artist Kairo translated mood and rhythm into color and cut. The result is a capsule that feels suspended between beat and movement, where layers can shift as quickly as a track sequence.\n\nWhat makes the partnership work is its sense of balance. The garments carry the precision of fashion while holding the emotional openness of sound.`,
     readTime: '6 min read',
@@ -97,7 +103,7 @@ const posts = [
     author: 'Elio Grant',
     date: '2026-05-29',
     category: 'Community Events',
-    image: '/src/assets/vogue/Floral.jpg',
+    image: floral,
     excerpt: 'An intimate evening of music, skate sessions, and small-batch releases.',
     content: `Community Night was designed to feel less like a party and more like an observatory. Guests moved between an audio set, a pop-up table, and a small skate section that kept the energy loose and local.\n\nThe event showed that the label is not only about garments. It is also about the circles that gather around them, and the ways those circles evolve over time.`,
     readTime: '5 min read',
@@ -110,7 +116,7 @@ const posts = [
     author: 'Mina Sol',
     date: '2026-05-18',
     category: 'Fashion Tips',
-    image: '/src/assets/vogue/Stussy.webp',
+    image: stussy,
     excerpt: 'A compact strategy for creating a wardrobe that feels polished without becoming rigid.',
     content: `A stronger capsule begins with a clear understanding of proportion. Choose a handful of textures and shapes that can be layered, then build around them rather than around novelty.\n\nThe most useful wardrobe pieces are the ones that can be worn in several configurations. That is how a capsule becomes durable rather than decorative.`,
     readTime: '4 min read',
