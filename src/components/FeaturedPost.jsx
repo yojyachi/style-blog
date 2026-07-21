@@ -4,7 +4,7 @@ const FeaturedPost = ({ post }) => {
   return (
     <section className="featured-card">
       <div className="media-shell">
-        <img src={post.image} alt={post.title} />
+        <img src={post.image} alt={post.title} loading="eager" />
       </div>
       <div className="featured-copy">
         <p className="eyebrow">Featured story</p>

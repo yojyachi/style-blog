@@ -109,7 +109,7 @@ img {
 }
 
 .hero-section {
-  padding: 4rem 0 3rem;
+  padding: 4.5rem 0 3.2rem;
   position: relative;
 }
 
@@ -123,9 +123,9 @@ img {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 2rem;
-  align-items: center;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.2rem;
+  align-items: stretch;
 }
 
 .hero-copy h1,
@@ -212,10 +212,13 @@ img {
 
 .hero-panel {
   padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .section-space {
-  padding: 2rem 0 3rem;
+  padding: 2.2rem 0 3.2rem;
 }
 
 .section-heading {
@@ -223,7 +226,7 @@ img {
   justify-content: space-between;
   align-items: end;
   gap: 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.15rem;
 }
 
 .eyebrow {
@@ -242,8 +245,10 @@ img {
 
 .featured-card {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1.05fr 0.95fr;
   overflow: hidden;
+  align-items: stretch;
+  min-height: 320px;
 }
 
 .featured-card img,
@@ -252,14 +257,25 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  min-height: 280px;
   display: block;
+}
+
+.featured-card .media-shell img {
+  aspect-ratio: 1200 / 628;
+  min-height: 280px;
+  object-position: center;
+}
+
+.card .media-shell img {
+  aspect-ratio: 1000 / 1000;
+  min-height: 240px;
 }
 
 .media-shell {
   position: relative;
   overflow: hidden;
   background: #ece6dd;
+  min-height: 260px;
 }
 
 .media-shell::after {
@@ -293,9 +309,13 @@ img {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
+  align-items: stretch;
 }
 
 .card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   overflow: hidden;
   transition: transform 180ms ease, box-shadow 180ms ease;
   border: 1px solid rgba(17, 17, 17, 0.06);
@@ -307,6 +327,12 @@ img {
   box-shadow: 0 24px 48px rgba(17, 17, 17, 0.1);
 }
 
+.card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
 .card-content h3,
 .featured-copy h2,
 .trending-item h3,
@@ -316,6 +342,11 @@ img {
 .footer h4 {
   margin: 0.3rem 0 0.6rem;
   font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+}
+
+.card-excerpt {
+  flex: 1;
+  margin-bottom: 1rem;
 }
 
 .card-meta {
@@ -332,7 +363,7 @@ img {
 .contact-form input,
 .contact-form textarea {
   width: 100%;
-  padding: 0.9rem 1rem;
+  padding: 0.95rem 1rem;
   border: 1px solid rgba(17, 17, 17, 0.12);
   border-radius: 999px;
   background: #ffffff;

@@ -4,7 +4,7 @@ const BlogCard = ({ post }) => {
   return (
     <article className="card">
       <div className="media-shell">
-        <img src={post.image} alt={post.title} className="card-image" />
+        <img src={post.image} alt={post.title} className="card-image" loading="lazy" />
       </div>
       <div className="card-content">
         <p className="eyebrow">{post.category}</p>
